@@ -47,6 +47,5 @@ Forums: http://www.colossuscointalk.org/
 ### ColossuscoinXT – Extremely resource friendly | Lightning fast | Stealth Anonymous 
 
 
-
 Website:
 [https://colossuscoinxt.org](https://colossuscoinxt.org)
