@@ -15,7 +15,7 @@ COLX is a cutting edge cryptocurrency, with many features not available in most 
 <tr><td>Difficulty Retargeting</td><td>Every Block</td></tr>
 </table>
 
-ColossusCoinXT is an open source, peer-to-peer, energy-saving, community driven, decentralized and modern POS3.0 Masternode-Cryptocurrency. ColossuscoinXT has active wallet development and brings new features and active community involvement.
+ColossusXT is an open source, peer-to-peer, energy-saving, community driven, decentralized and modern POS3.0 Masternode-Cryptocurrency. ColossusXT has active wallet development and brings new features and active community involvement.
 
 ### Official ANN on Bitcointalk: 
 
@@ -41,15 +41,15 @@ Discord Community: https://discord.gg/pRbDzPd
 
 Telegram Community: https://t.me/colossuscoin
 
-Forums: http://www.colossuscointalk.org/
+Forums: http://forum.colossusxt.io
 
 Terms of Service: 
 https://colossuscoinxt.org/2018/01/colx-terms-of-service-tos/ 
-ColossuscoinXT software is an experimental software. 
+ColossusXT software is an experimental software. 
 There is no guarantee given here. Use it at your own risk and please do your due diligence when investing.
 
-### ColossuscoinXT – Extremely resource friendly | Lightning fast | Stealth Anonymous 
+### ColossusXT – Extremely resource friendly | Lightning fast | Stealth Anonymous 
 
 
 Website:
-[https://colossuscoinxt.org](https://colossuscoinxt.org)
+[https://colossusxt.io](https://colossusxt.io)
